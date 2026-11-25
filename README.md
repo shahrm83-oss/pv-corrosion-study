@@ -1,20 +1,29 @@
-# Corrosion Study for PV Mounting Systems
+# Salt corrosion in rooftop solar mounts
 
-**Course:** MSE 306 - Material Science and Engineering · Boston University
-**Focus:** Aluminium and Steel corrosion behaviour in Boston's coastal environment
+Team project (4 students) for ENG ME 306, Materials Science, at Boston University. We studied why Boston's coastal environment attacks the aluminium and steel that hold rooftop solar panels in place, and which materials and treatments hold up best.
 
-## Overview
-Solar installations along the northeastern coastline in the US face extreme degradation due to increased exposure to salt-saturated air and temperature fluctuations. The study compares two mounting materials, **AA6063-T6 aluminium** and **hot-dip galvanised steel**, and evaluates the treatment strategies to extend the product lifespan.
+**Full write-up:** [shahrm83-oss.github.io/corrosion.html](https://shahrm83-oss.github.io/corrosion.html)
 
-## What I Did
-- Analysed the corrosion mechanisms affecting aluminium in marine environments. Specifically, **intergranular corrosion** and **pitting**.
-- Evaluated **anodisation** as a surface treatment for aluminium.
-- Assessed the effectiveness of **hot-dip galvanising** on steel mounting hardware.
-- Reviewed electrochemical data and corrosion rate models which are relevant to Boston's climate conditions.
-- Concluded with recommendations on material selection and protective coating for PV installations.
+## The problem
+Three chloride and moisture sources hit Boston rooftops together:
+- **Marine aerosols:** sea spray carries salt that attacks protective oxide films
+- **Deicing salts:** winter road salt adds a second chloride source
+- **Freeze–thaw:** water expands in joints, widening gaps and loosening fasteners
 
-## Key Findings
-- AA6063-T6 with a **25 µm hard-anodised coating** outperforms untreated alumium by margins.
-- **Galvanic coupling** between the aluminium frames and steel fasteners is a major vulnerability and so isolation washers is the major recommendation.
-- Hot-dip galvanised steel provides enough protection for inland installations but needs **additional barrier coatings** for coastal installations.
-- Anodised aluminium is preferred as the primary structural material.
+Corroded fasteners lose clamping force, corroded grounding raises shock and fire risk, and early failure shortens system life.
+
+## The materials science
+- Chloride ions break through the passive Al₂O₃ film and start pitting
+- Aluminium rail + steel fastener + salt water forms a galvanic cell, so the aluminium corrodes at the bolt
+- Pits concentrate stress and start fatigue cracks under wind loading
+- Processing matters: extrusion and T6 heat treatment can leave intergranular corrosion paths; sealed anodising builds a dense oxide barrier
+
+## Two solutions compared
+| | Solution 1 | Solution 2 |
+|---|---|---|
+| Rails | Anodised aluminium | Hot-dip galvanised steel |
+| Fasteners | 316 stainless steel | Galvanised steel |
+| Extra protection | Polymer isolation washers | Powder coating |
+| Strength | Salt resistance, light roof loading | Snow load, higher stiffness and tensile strength |
+
+The isolation washers in Solution 1 break the electrical contact between the aluminium and steel, which removes the galvanic couple.
